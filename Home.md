@@ -2,15 +2,6 @@ Welcome to the cub3D wiki!
 
 Map data must appear last in the configuration file and be properly enclosed.
 
-Expected format:
-  ┌─────────────────────────────────────────┐
-  │  111111111111                           │
-  │  100000000001                           │
-  │  100110011001                           │
-  │  100000N00001                           │
-  │  111111111111                           │
-  └─────────────────────────────────────────┘
-
 Valid characters:
   0     <- Floor (walkable area)
   1     <- Wall
