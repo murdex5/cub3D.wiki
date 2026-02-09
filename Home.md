@@ -12,31 +12,10 @@ Valid characters:
   space <- Empty area (must not be accessible)
 
 Examples of valid maps:
-  ✓ Map fully enclosed by walls ('1')
-  ✓ Contains exactly one player position (N, S, E, or W)
-  ✓ No gaps or holes in wall boundaries
-  ✓ All walkable areas ('0') are enclosed
-
-Examples of invalid maps:
-  ✗ 11111              <- Map not closed
-     10001
-     10N01
-     1000
-
-  ✗ 111111             <- Multiple player positions
-     10N001
-     10S001
-     111111
-
-  ✗ 111111             <- Hole in the map
-     10 001
-     10N001
-     111111
-
-  ✗ 111111             <- Walkable area touches edge
-     000001
-     10N001
-     111111
+  ✅ Map fully enclosed by walls ('1')
+  ✅ Contains exactly one player position (N, S, E, or W)
+  ✅ No gaps or holes in wall boundaries
+  ✅ All walkable areas ('0') are enclosed
 
 Rules:
   • Map must be completely enclosed by walls ('1').
